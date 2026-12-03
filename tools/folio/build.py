@@ -636,7 +636,8 @@ def main():
     files = {"masthead": build_masthead(), "marquee": build_marquee(), "work": build_work(cache)}
     for name, svg in files.items():
         p = os.path.join(OUT, f"{name}.svg")
-        with open(p, "w") as fh:
+        # marquee.svg holds box drawing characters, so do not rely on the locale encoding
+        with open(p, "w", encoding="utf-8") as fh:
             fh.write(svg)
         print(f"{os.path.relpath(p, ROOT):30s} {len(svg) / 1024:7.1f} KB")
 
