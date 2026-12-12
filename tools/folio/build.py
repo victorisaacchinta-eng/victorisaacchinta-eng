@@ -2,15 +2,17 @@
 """
 Image generator for the github.com/victorisaacchinta-eng profile README.
 
-A Swiss poster in white, signal red and black, with the pictures drawn in
-ASCII: a microchip and four emblems are raymarched from signed distance
-fields, shaded, and turned into characters frame by frame, so they spin.
-Fonts (Jersey 10, Silkscreen, Pixelify Sans, Commit Mono, all OFL-1.1) are subset and embedded,
-so GitHub shows the SVGs exactly as built.
+A phosphor style in black, lime, forest and mint. The masthead embeds the
+dithered globe from assets/folio/globe.gif, which globe.py makes. The four
+objects in work.svg are raymarched from signed distance fields, shaded, and
+turned into ASCII frame by frame, so they move. Fonts (Jersey 10, Silkscreen,
+Pixelify Sans, Commit Mono, all OFL-1.1) are downloaded on first use, subset
+and embedded, so GitHub shows the SVGs exactly as built.
 
     pip install numpy fonttools brotli pyfiglet
     python3 tools/folio/build.py
-Output goes to assets/folio/.
+Output goes to assets/folio/. fontTools stamps the build time into each
+embedded font, so set SOURCE_DATE_EPOCH to get byte-identical rebuilds.
 """
 import math
 import os
