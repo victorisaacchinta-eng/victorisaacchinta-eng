@@ -221,7 +221,12 @@ def font_path(key):
     os.makedirs(FONT_DIR, exist_ok=True)
     p = os.path.join(FONT_DIR, key + ".woff2")
     if not os.path.exists(p):
-        urllib.request.urlretrieve(FONTSOURCE + FONT_FILES[key], p)
+        # Download beside the target and move it into place only when complete, so a cut
+        # download never leaves a truncated font that every later build would load.
+        part = p + ".part"
+        with urllib.request.urlopen(FONTSOURCE + FONT_FILES[key], timeout=60) as r, open(part, "wb") as f:
+            f.write(r.read())
+        os.replace(part, p)
     return p
 
 
