@@ -514,8 +514,8 @@ DECKS = [  # what the decoding line cycles through
     "building 3D for the browser",
     "building products from zero to one",
 ]
-FACTS = [("Founder", "Rotciv Inc."), ("Product", "Founder's Office, Interseqt"),
-         ("Record", "3x national-level hackathon wins"), ("Based", "Hyderabad, India")]
+FACTS = [("Lab", "Rotciv, my product lab"), ("Product", "Founder's Office, Interseqt"),
+         ("Record", "4 hackathon wins, 2 national 1sts"), ("Based", "Hyderabad, India")]
 WORK_TITLE = "What I work on"
 WORK = [
     dict(obj="plexus", title="Agents", body="Autonomous systems, multimodal intelligence and agentic workflows."),
@@ -536,8 +536,8 @@ def gif_data(path):
 def build_masthead():
     W, H = 1600, 1000
     sv = Svg(W, H, BLACK, "Victor Isaac",
-             "Victor Isaac. Engineer, product builder, founder, Hyderabad, India. Founder of Rotciv Inc., Founder's "
-             "Office at Interseqt, 3x national-level hackathon wins. A dithered globe turns on the right, starting over India.")
+             "Victor Isaac. Engineer, product builder, founder, Hyderabad, India. Runs Rotciv, a product lab; Founder's "
+             "Office at Interseqt; four hackathon wins in 2026, two of them national first prizes. A dithered globe turns on the right, starting over India.")
     M = 84
     globe = os.path.join(OUT, "globe.gif")
     gs = 660

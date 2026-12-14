@@ -5,11 +5,11 @@
 -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/victorisaacchinta-eng/victorisaacchinta-eng/main/assets/folio/masthead.svg?v=4" width="100%" alt="Victor Isaac. Engineer, product builder, founder, Hyderabad, India. Founder of Rotciv Inc., Founder's Office at Interseqt, 3x national-level hackathon wins. A dithered globe turns beside the name.">
+  <img src="https://raw.githubusercontent.com/victorisaacchinta-eng/victorisaacchinta-eng/main/assets/folio/masthead.svg?v=5" width="100%" alt="Victor Isaac. Engineer, product builder, founder, Hyderabad, India. Runs Rotciv, a product lab; Founder's Office at Interseqt; four hackathon wins in 2026, two of them national first prizes. A dithered globe turns beside the name.">
 </p>
 
 <p align="center">
-  <b>Engineer, product builder, founder.</b> 3x national-level hackathon wins. Based in Hyderabad, India.<br>
+  <b>Engineer, product builder, founder.</b> Four hackathon wins in 2026, two of them national first prizes. Based in Hyderabad, India.<br>
   I build AI agents, gesture and voice interfaces, and products that ship.
 </p>
 
